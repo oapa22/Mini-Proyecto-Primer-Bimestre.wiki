@@ -1,3 +1,7 @@
+dt %>%
+  kbl(caption = "Recreating booktabs style table") %>%
+  kable_classic(full_width = F, html_font = "Cambria"
+
 | **f(x)** | **Simpson 1/3**           | **Simpson Compuesta**     | **Simpson Extendida** | **Valor esperado** |
 |----------|---------------------------|---------------------------|-----------------------|--------------------|
 |          | **0.0033333333333329662** | **0.0033333333333338544** |                       |           **7,33** |
